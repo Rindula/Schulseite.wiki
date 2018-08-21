@@ -1,0 +1,1 @@
+Der Sourcecode darf nur unter der Domain rindula.de geführt werden. Private Nutzung, welche nicht öffentlich im Internet zugänglich ist, ist gestattet.
